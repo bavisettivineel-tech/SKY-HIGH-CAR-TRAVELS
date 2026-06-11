@@ -27,7 +27,7 @@ export function Booking() {
   function submit(e: React.FormEvent) {
     e.preventDefault();
     const msg =
-      `*New Booking — Sai Ram Car Travels*%0A` +
+      `*New Booking — Sky High car travels*%0A` +
       `*Name:* ${form.name}%0A` +
       `*Phone:* ${form.phone}%0A` +
       `*Trip Type:* ${form.tripType}%0A` +
@@ -37,7 +37,7 @@ export function Booking() {
       `*Date:* ${form.date}%0A` +
       `*Time:* ${form.time}%0A` +
       `*Notes:* ${form.notes}`;
-    window.open(`https://wa.me/916303663911?text=${msg}`, "_blank");
+    window.open(`https://wa.me/919603108889?text=${msg}`, "_blank");
   }
 
   const inputCls =

@@ -72,21 +72,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sai Ram Car Travels Pithapuram | Best Car Rental & Cab Service in Kakinada | Book 24/7: +91 63036 63911" },
+      { title: "Sky High car travels Amalapuram | Best Car Rental & Cab Service | Book 24/7: +91 96031 08889" },
       {
         name: "description",
         content:
-          "Sai Ram Car Travels is the #1 rated car rental & cab service in Pithapuram, Kakinada & East Godavari. ⭐5.0 Google Rating (58 Reviews). Available 24/7 for Outstation, Airport Transfer, Wedding Cars & Tour Packages. Book Sedan, Ertiga, Innova Crysta, Tempo Traveller at best rates. Call +91 63036 63911.",
+          "Sky High car travels is the #1 rated car rental & cab service in Amalapuram, East Godavari. ⭐5.0 Google Rating (58 Reviews). Available 24/7 for Outstation, Airport Transfer, Wedding Cars & Tour Packages. Book Sedan, Ertiga, Innova Crysta, Tempo Traveller at best rates. Call +91 96031 08889.",
       },
       {
         name: "keywords",
         content:
-          "sai ram car travels, sairam travels pithapuram, travels in pithapuram, travels in kakinada, near by car travels, car travels near me, best travels in pithapuram, cab service pithapuram, taxi pithapuram, car rental kakinada, cab service kakinada, taxi kakinada, outstation cab pithapuram, airport transfer pithapuram, rajahmundry airport cab, vizag airport taxi, innova crysta pithapuram, tempo traveller pithapuram, sedan rental pithapuram, best cab service pithapuram, 24 hour taxi pithapuram",
+          "sky high car travels, sky high travels amalapuram, travels in amalapuram, travels in andhra pradesh, near by car travels, car travels near me, best travels in amalapuram, cab service amalapuram, taxi amalapuram, car rental amalapuram, cab service andhra pradesh, outstation cab amalapuram, airport transfer amalapuram, rajahmundry airport cab, vizag airport taxi, innova crysta amalapuram, tempo traveller amalapuram, sedan rental amalapuram, best cab service amalapuram, 24 hour taxi amalapuram",
       },
-      { property: "og:title", content: "Sai Ram Car Travels Pithapuram | Best Car Rental & Cab Service | Book 24/7" },
+      { property: "og:title", content: "Sky High car travels Amalapuram | Best Car Rental & Cab Service | Book 24/7" },
       {
         property: "og:description",
-        content: "Pithapuram's most trusted 5★ rated car rental & cab service. Serving Pithapuram, Kakinada, Rajahmundry & all AP/Telangana. Innova Crysta, Tempo Traveller, Sedans. Call +91 63036 63911.",
+        content: "Amalapuram's most trusted 5★ rated car rental & cab service. Serving Amalapuram, Rajahmundry & all AP/Telangana. Call +91 96031 08889.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

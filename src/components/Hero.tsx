@@ -69,7 +69,7 @@ export function Hero() {
         >
           <img
             src={heroCar}
-            alt="Toyota Fortuner luxury SUV — Sai Ram Car Travels premium fleet"
+            alt="Toyota Fortuner luxury SUV — Sky High car travels premium fleet"
             width={1920}
             height={1280}
             className="w-full h-full object-cover object-center select-none pointer-events-none"
@@ -97,7 +97,7 @@ export function Hero() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-green-400" />
             </span>
             <span className="text-[10px] sm:text-xs uppercase tracking-widest text-white/90">
-              ★ 5.0 Rated · Open 24 Hours · Pithapuram
+              ★ 5.0 Rated · Open 24 Hours · Amalapuram
             </span>
           </motion.div>
 
@@ -108,7 +108,7 @@ export function Hero() {
             className="font-display font-black mt-6 leading-[0.92]"
             style={{ fontSize: "clamp(44px, 9vw, 110px)" }}
           >
-            <span className="block text-white drop-shadow-lg">SAI RAM</span>
+            <span className="block text-white drop-shadow-lg">SKY HIGH</span>
             <span className="block gold-text-gradient">CAR TRAVELS</span>
           </motion.h1>
 
@@ -118,7 +118,7 @@ export function Hero() {
             transition={{ delay: 1.1, duration: 0.8 }}
             className="font-accent italic text-lg md:text-2xl mt-4 text-white/80"
           >
-            Premium Car Rentals & Cab Service in Pithapuram, Kakinada & surrounding areas. The best travels near you, available 24/7.
+            Premium Car Rentals & Cab Service in Amalapuram, Andhra Pradesh & surrounding areas. The best travels near you, available 24/7.
           </motion.p>
 
           <motion.div

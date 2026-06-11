@@ -3,9 +3,9 @@ import { motion } from "framer-motion";
 import { Phone, MapPin, Clock, MessageCircle } from "lucide-react";
 
 const cards = [
-  { icon: Phone,         label: "Phone / Call",   value: "+91 63036 63911",                  link: "tel:+916303663911" },
-  { icon: MessageCircle, label: "WhatsApp",        value: "+91 63036 63911",                  link: "https://wa.me/916303663911" },
-  { icon: MapPin,        label: "Address",         value: "Pithapuram, Andhra Pradesh 533450" },
+  { icon: Phone,         label: "Phone / Call",   value: "+91 96031 08889",                  link: "tel:+919603108889" },
+  { icon: MessageCircle, label: "WhatsApp",        value: "+91 96031 08889",                  link: "https://wa.me/919603108889" },
+  { icon: MapPin,        label: "Address",         value: "Deluxe road, Madhurams Sweet Shop Besides Clock Tower, D.No. 3, Amalapuram, Andhra Pradesh 533201" },
   { icon: Clock,         label: "Working Hours",   value: "Open 24 Hours · 7 Days a Week",    highlight: true },
 ];
 
@@ -51,8 +51,8 @@ export function Contact() {
           className="border border-navy/15 rounded-2xl overflow-hidden h-full min-h-[400px] navy-glow"
         >
           <iframe
-            title="Sai Ram Car Travels — Pithapuram"
-            src="https://www.google.com/maps?q=Pithapuram,+Andhra+Pradesh+533450&output=embed"
+            title="Sky High car travels — Amalapuram"
+            src="https://www.google.com/maps?q=Deluxe+road,+Madhurams+Sweet+Shop+Besides+Clock+Tower,+D.No.+3,+Amalapuram,+Andhra+Pradesh+533201&output=embed"
             className="w-full h-full min-h-[400px]"
             style={{ filter: "grayscale(0.2)" }}
             loading="lazy"

@@ -27,7 +27,7 @@ const cars: CarItem[] = [
     features: ["AC", "Music System", "GPS"],
     price: "₹12/km",
     image: sedanImg,
-    whatsapp: "Hi, I want to book a Sedan from Sai Ram Car Travels",
+    whatsapp: "Hi, I want to book a Sedan from Sky High car travels",
   },
   {
     type: "Premium Class",
@@ -37,7 +37,7 @@ const cars: CarItem[] = [
     features: ["AC", "Push-back Seats", "Music", "GPS"],
     price: "₹16/km",
     image: innovaImg,
-    whatsapp: "Hi, I want to book an Innova Crysta from Sai Ram Car Travels",
+    whatsapp: "Hi, I want to book an Innova Crysta from Sky High car travels",
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ const cars: CarItem[] = [
     features: ["AC", "Push-back Seats", "Music", "Luggage Space"],
     price: "₹22/km",
     image: tempoImg,
-    whatsapp: "Hi, I want to book a Tempo Traveller from Sai Ram Car Travels",
+    whatsapp: "Hi, I want to book a Tempo Traveller from Sky High car travels",
   },
   {
     type: "Family MPV",
@@ -58,7 +58,7 @@ const cars: CarItem[] = [
     features: ["AC", "Push-back Seats", "Music", "Boot Space"],
     price: "₹14/km",
     image: ertigaImg,
-    whatsapp: "Hi, I want to book a Maruti Ertiga from Sai Ram Car Travels",
+    whatsapp: "Hi, I want to book a Maruti Ertiga from Sky High car travels",
   },
   {
     type: "Compact Sedan",
@@ -68,7 +68,7 @@ const cars: CarItem[] = [
     features: ["AC", "Music System", "Spacious Boot"],
     price: "₹12/km",
     image: amazeImg,
-    whatsapp: "Hi, I want to book a Honda Amaze from Sai Ram Car Travels",
+    whatsapp: "Hi, I want to book a Honda Amaze from Sky High car travels",
   },
 ];
 
@@ -77,7 +77,7 @@ export function Fleet() {
     <Section id="fleet" label="Our Fleet" title="Vehicles for Every Journey" bgClass="bg-surface">
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
         {cars.map((car, i) => {
-          const link = `https://wa.me/916303663911?text=${encodeURIComponent(car.whatsapp)}`;
+          const link = `https://wa.me/919603108889?text=${encodeURIComponent(car.whatsapp)}`;
           return (
             <motion.div
               key={car.name}

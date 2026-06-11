@@ -9,11 +9,11 @@ export function Footer() {
     >
       {/* SEO keyword block */}
       <div className="sr-only" aria-hidden="true">
-        Sai Ram Car Travels — best car rental service in Pithapuram, Kakinada, Andhra Pradesh.
-        Book outstation cab from Pithapuram to Hyderabad, Visakhapatnam, Vijayawada, Tirupati, Rajahmundry.
-        Toyota Innova Crysta hire Pithapuram. Tempo Traveller booking Pithapuram. Sedan taxi Pithapuram.
-        Airport transfer Rajahmundry airport. Airport cab Vizag airport. Wedding car rental Pithapuram.
-        Corporate cab service Pithapuram. 24 hour taxi Pithapuram. Local cab Pithapuram. Tour packages Pithapuram.
+        Sky High car travels — best car rental service in Amalapuram, Andhra Pradesh.
+        Book outstation cab from Amalapuram to Hyderabad, Visakhapatnam, Vijayawada, Tirupati, Rajahmundry.
+        Toyota Innova Crysta hire Amalapuram. Tempo Traveller booking Amalapuram. Sedan taxi Amalapuram.
+        Airport transfer Rajahmundry airport. Airport cab Vizag airport. Wedding car rental Amalapuram.
+        Corporate cab service Amalapuram. 24 hour taxi Amalapuram. Local cab Amalapuram. Tour packages Amalapuram.
       </div>
 
       {/* Top border accent */}
@@ -38,19 +38,19 @@ export function Footer() {
                 <rect x="6" y="24" width="24" height="2" fill="url(#fLogoGold)" />
               </svg>
               <div className="flex flex-col leading-none">
-                <span className="font-display font-black text-white text-lg tracking-wide">SAI RAM</span>
+                <span className="font-display font-black text-white text-lg tracking-wide">SKY HIGH</span>
                 <span className="font-body text-[10px] tracking-[0.4em] text-white/55">CAR TRAVELS</span>
               </div>
             </div>
             <p className="mt-4 text-sm text-white/50 leading-relaxed">
-              Premium car rental services in Pithapuram, Andhra Pradesh — serving passengers across AP and Telangana with 5-star care.
+              Premium car rental services in Amalapuram, Andhra Pradesh — serving passengers across AP and Telangana with 5-star care.
             </p>
             <div className="flex gap-3 mt-5">
-              <a href="https://wa.me/916303663911" target="_blank" rel="noopener noreferrer"
+              <a href="https://wa.me/919603108889" target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-navy transition-colors">
                 <MessageCircle size={18} />
               </a>
-              <a href="tel:+916303663911"
+              <a href="tel:+919603108889"
                 className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-navy transition-colors">
                 <Phone size={18} />
               </a>
@@ -86,10 +86,10 @@ export function Footer() {
         </div>
 
         <div className="pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-white/35">
-          <div>© 2026 Sai Ram Car Travels, Pithapuram. All rights reserved.</div>
+          <div>© 2026 Sky High car travels, Amalapuram. All rights reserved.</div>
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1 text-gold"><Star size={12} fill="currentColor" /> 5.0 · 58 Reviews</span>
-            <a href="tel:+916303663911" className="text-gold hover:text-gold-light transition-colors">+91 63036 63911</a>
+            <a href="tel:+919603108889" className="text-gold hover:text-gold-light transition-colors">+91 96031 08889</a>
           </div>
         </div>
       </div>

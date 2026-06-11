@@ -27,13 +27,13 @@ export function Routes() {
       id="routes"
       label="Destinations"
       title="Where We Take You"
-      subtitle="Looking for reliable travels in Pithapuram or travels in Kakinada for outstation trips? Sai Ram Car Travels provides comfortable cabs and clean vehicles to all major cities and tourist spots across Andhra Pradesh & Telangana."
+      subtitle="Looking for reliable travels in Amalapuram for outstation trips? Sky High car travels provides comfortable cabs and clean vehicles to all major cities and tourist spots across Andhra Pradesh & Telangana."
       bgClass="bg-surface"
     >
       <div className="flex justify-center mb-12">
         <div className="inline-flex items-center gap-2 px-6 py-3 navy-gradient text-white font-bold uppercase tracking-widest text-sm rounded-full navy-glow">
           <MapPin size={16} />
-          Pithapuram · Your Starting Point
+          Amalapuram · Your Starting Point
         </div>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -46,7 +46,7 @@ export function Routes() {
             transition={{ duration: 0.5, delay: i * 0.04 }}
             className="group relative bg-white border border-navy/10 rounded-xl p-5 hover:border-navy/40 hover:-translate-y-1 hover:navy-glow transition-all duration-300 overflow-hidden"
           >
-            <div className="text-[10px] uppercase tracking-[0.3em] text-foreground/40">From Pithapuram</div>
+            <div className="text-[10px] uppercase tracking-[0.3em] text-foreground/40">From Amalapuram</div>
             <div className="flex items-center gap-3 mt-2">
               <div className="w-8 h-8 rounded-full navy-gradient flex items-center justify-center flex-shrink-0">
                 <ArrowRight size={14} className="text-white" />
